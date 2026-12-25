@@ -1,0 +1,15 @@
+# Gravações e projetos pessoais não vão para o GitHub
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.m4a
+*.mid
+*.midi
+*.estudio
+creditos*.txt
+
+# Arquivos do sistema
+Thumbs.db
+desktop.ini
+.DS_Store
