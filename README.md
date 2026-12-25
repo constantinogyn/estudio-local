@@ -37,6 +37,8 @@ Versão 5. Testado no Chromium com entradas de áudio simuladas. Ainda faltam te
 
 [`docs/prompt-continuar-estudio-local.md`](docs/prompt-continuar-estudio-local.md) traz um pedido pronto para uma IA que programe, com a arquitetura, as regras e os testes.
 
-## Peças de terceiros
+## Licença
 
-Veja [`licencas/LEIA-ME.md`](licencas/LEIA-ME.md).
+O código do Estúdio local usa a [licença MIT](LICENSE): você pode usar, modificar e distribuir, mantendo o aviso de autoria.
+
+As peças de terceiros têm licenças próprias, listadas em [`licencas/LEIA-ME.md`](licencas/LEIA-ME.md).
